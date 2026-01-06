@@ -1,0 +1,159 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: grid;
+    background-color: #fafafa;
+    font-family: Arial, sans-serif;
+    grid-template-rows: 100px 1fr 100px;
+    grid-template-areas: 
+        "header"
+        "main"
+        "footer";
+}
+
+.header{
+    grid-area: header;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.header_logo{
+    width: 150px;
+    height: auto;
+}
+
+.header_text{
+    display: flex;
+    gap: 30px;
+}
+
+.header_search{
+    height: 25px;
+    margin-bottom: 10px;
+}
+
+.main{
+    grid-area: main;
+}
+
+.main_news{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.main_news_img{
+    width: 100%;
+}
+
+.main_news_black{
+    background-color: black;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+    padding: 80px;
+    border-radius: 0 25px 25px 0;
+}
+
+.main_news_black_time{
+    display: flex;
+    align-items: center;
+}
+
+.main_news_black_time-logo{
+    height: 10px;
+}
+
+.category-blue{
+    background-color: rgb(0, 132, 255);
+    width: 70px;
+    text-align: center;
+    height: 25px;
+    padding-top: 3px; 
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.category-blue:hover{
+    background-color: rgb(0, 118, 229);
+}
+
+.main_news_black-title{
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.main_news_black-title:hover{
+    color: rgb(0, 132, 255);
+}
+
+.main_news_black-data{
+    color: #d4d4d4;
+}
+
+.main_news_black-link{
+    color: rgb(0, 132, 255);
+}
+
+.main_news_black-link:hover{
+    color: rgb(129, 194, 255);
+}
+
+.cards{
+    display: grid;
+    grid-template-columns: repeat(3,400px);   
+    gap: 30px;
+    padding-left: 100px;
+    margin-top: 50px;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    border-radius: 20px;
+    background-color: white;
+    border: 1px solid #d4d4d4;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.category-white{
+    background-color: rgb(255, 255, 255);
+    width: 100px;
+    text-align: center;
+    height: 25px;
+    padding-top: 3px; 
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    border: 1px solid gray;
+}
+
+.card-title{
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px;
+}
+
+.card-time{
+    display: flex;
+    gap: 10px;
+    padding-top: 10px;
+    padding-left: 10px;
+    align-items: center;
+}
+
+.card-data{
+    padding-left: 10px;
+    padding-bottom: 10px;
+    color: gray;
+}
