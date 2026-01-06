@@ -4,6 +4,17 @@
     box-sizing: border-box;
 }
 
+a,
+a:visited,
+a:hover,
+a:active,
+a:focus {
+  text-decoration: none;
+  color: inherit; 
+  outline: none;  
+}
+
+
 body {
     display: grid;
     background-color: #fafafa;
@@ -30,7 +41,7 @@ body {
 
 .header_text{
     display: flex;
-    gap: 30px;
+    gap: 10px;
 }
 
 .header_search{
@@ -169,7 +180,7 @@ body {
 
 .card-image {
   height: 250px;
-  overflow: hidden; /* обрезаем только область картинки */
+  overflow: hidden; 
 }
 
 .category-img {
@@ -180,7 +191,6 @@ body {
   transition: transform .5s ease;
 }
 
-/* увеличиваем при наведении на карточку */
 .card:hover .category-img {
   transform: scale(1.15);
 }
@@ -188,3 +198,31 @@ body {
 .card:hover{
     color: rgb(0, 132, 255);
 }
+
+@media (max-width: 1000px) {
+    .cards {
+        grid-template-columns: repeat(2,1fr);
+        justify-content: center;
+        padding: 10px;
+    }
+    .main_news{
+        grid-template-columns: 1fr;
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+}
+
+@media (max-width: 320px) {
+    .cards {
+        grid-template-columns: 1fr;
+        justify-content: center;
+        padding: 10px;
+        width: 100%;
+    }
+    .main_news{
+        grid-template-columns: 1fr;
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+}
+
